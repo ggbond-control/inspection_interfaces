@@ -9,3 +9,4 @@ string video_stream_url
 float64 callback_interval_seconds
 bool streaming
 string reason
+uint32 result_timeout_seconds
