@@ -1,2 +1,3 @@
 ---
 inspection_interfaces/RouteStatus route_status
+bool navigation_available
