@@ -12,6 +12,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "action/CenterGimbalAndCapture.action"
   "action/SetGPSGoal.action"
   "action/PlanMission.action"
+  "msg/SensorMeasurement.msg"
+  "msg/SensorSample.msg"
   "msg/TaskState.msg"
   "msg/TaskReport.msg"
   "msg/RouteStatus.msg"
