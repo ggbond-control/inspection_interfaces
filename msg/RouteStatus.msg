@@ -21,6 +21,7 @@ uint8 CHARGING=5
 uint8 WAITING=6
 uint8 phase
 uint32 current_waypoint_id
+string current_waypoint_uid
 uint32 current_task_id
 string current_task_type
 uint8 task_state
